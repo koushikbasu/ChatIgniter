@@ -1,0 +1,96 @@
+#--------------------------------------------------------------------
+# Example Environment Configuration file
+#
+# This file can be used as a starting point for your own
+# custom .env files, and contains most of the possible settings
+# available in a default install.
+#
+# By default, all of the settings are commented out. If you want
+# to override the setting, you must un-comment it by removing the '#'
+# at the beginning of the line.
+#--------------------------------------------------------------------
+
+#--------------------------------------------------------------------
+# ENVIRONMENT
+#--------------------------------------------------------------------
+
+# CI_ENVIRONMENT = production
+
+#--------------------------------------------------------------------
+# APP
+#--------------------------------------------------------------------
+
+# app.baseURL = ''
+# If you have trouble with `.`, you could also use `_`.
+# app_baseURL = ''
+# app.forceGlobalSecureRequests = false
+# app.CSPEnabled = false
+
+#--------------------------------------------------------------------
+# DATABASE
+#--------------------------------------------------------------------
+
+# database.default.hostname = localhost
+# database.default.database = ci4
+# database.default.username = root
+# database.default.password = root
+# database.default.DBDriver = MySQLi
+# database.default.DBPrefix =
+# database.default.port = 3306
+
+# If you use MySQLi as tests, first update the values of Config\Database::$tests.
+# database.tests.hostname = localhost
+# database.tests.database = ci4_test
+# database.tests.username = root
+# database.tests.password = root
+# database.tests.DBDriver = MySQLi
+# database.tests.DBPrefix =
+# database.tests.charset = utf8mb4
+# database.tests.DBCollat = utf8mb4_general_ci
+# database.tests.port = 3306
+
+#--------------------------------------------------------------------
+# ENCRYPTION
+#--------------------------------------------------------------------
+
+# encryption.key =
+
+#--------------------------------------------------------------------
+# SESSION
+#--------------------------------------------------------------------
+
+# session.driver = 'CodeIgniter\Session\Handlers\FileHandler'
+# session.savePath = null
+
+#--------------------------------------------------------------------
+# LOGGER
+#--------------------------------------------------------------------
+
+# logger.threshold = 4
+
+#--------------------------------------------------------------------
+# CHATIGNITER LLM CONFIGURATION
+#--------------------------------------------------------------------
+
+# Set a unique secret before running SuperAdminSeeder.
+# SUPERADMIN_EMAIL = admin@example.com
+# SUPERADMIN_PASSWORD = replace-with-a-long-random-secret
+
+LLM_PROVIDER = webiq
+GUEST_QUERY_LIMIT = 1
+# No key: labeled offline demo. Select a configured provider for real inference.
+NATIVE_PHP_MODEL = Llama-3.2-1B-Instruct-Q8_0.gguf
+WEBGPU_MODEL = Xenova/Qwen1.5-0.5B-Chat
+
+# OLLAMA_BASE_URL = http://127.0.0.1:11434
+# OLLAMA_MODEL = llama3.2:1b
+# WEBIQ_AGENT_ENABLED = false
+# WEBIQ_METAL_MODEL_PATH = /absolute/path/to/model.gguf
+
+# OPENROUTER_API_KEY = your_openrouter_api_key_here
+# OPENROUTER_MODEL = openrouter/auto
+
+# HUGGINGFACE_API_KEY = your_huggingface_api_key_here
+# HUGGINGFACE_MODEL = meta-llama/Llama-3.3-70B-Instruct
+
+
